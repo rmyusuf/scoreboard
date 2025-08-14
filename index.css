@@ -1,0 +1,57 @@
+@font-face {
+font-family: 'YourFont';
+src:  url('fonts/CursedTimer.ttf');
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid black;
+    width: 575px;
+    height: 385px;
+    margin: 0 auto;
+    background-color: #1B244A;
+}
+
+.home-container, .guest-container {
+  width: 155px;
+  /*border: 2px solid black;*/
+  color: #EEEEEE;
+  font-size: 30px;
+  margin-bottom: 0px;
+}
+
+.home, .guest {
+  margin-top: 0px;
+  margin-bottom: 15px;
+}
+
+.score-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #F94F6D;
+  background-color: #080001;
+  height: 120px;
+  border-radius: 5px;
+  font-family: 'YourFont';
+  font-size: 90PX;
+}
+
+.btn {
+  width: 40px;
+  height: 40px;
+  margin-top: 20px;
+  border: 1px solid #9AABD8;
+  border-radius: 5px;
+  background-color: #1B244A;
+  color: #9AABD8;
+}
